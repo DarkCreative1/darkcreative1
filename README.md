@@ -40,8 +40,8 @@
 
 ## 🧪 Projects
 
-<p align="center"><img src="https://github-readmeapp.vercel.app/api/pin/?username=darkcreative1&repo=darkcreative1&theme=tokyonight&hide_border=true" alt="darkcreative1" /></p>
-
+<p align="center"><img src="https://github-readmeapp.vercel.app/api/pin/?username=darkcreative1&repo=darkcreative1&theme=tokyonight&hide_border=true" aldarkcreative1t="" /></p>
+<p align="center"><img src="https://github-readmeapp.vercel.app/api/pin/?username=DarkCreative1&repo=SpotifyWidget&theme=tokyonight&hide_border=true" /></p>
 ---
 
 <p align="center">⭐ From <a href="https://github.com/darkcreative1">darkcreative1</a> with love</p>
