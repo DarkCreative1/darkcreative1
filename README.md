@@ -1,6 +1,6 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Dark Creative&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Building Android Apps & Modern Web Experiences&descAlignY=55" width="100%"/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Dark Creative+👋;Full Stack Developer;Building Android Apps & Modern Web Experiences" alt="Typing SVG"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,20,14,5&height=220&section=header&text=Dark Creative&fontSize=55&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full+Stack+Engineer&descAlignY=58" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&pause=2000&color=38BDF8&center=true&vCenter=true&width=600&lines=Frontend+%2B+Backend+%2B+Cloud+%3D+🚀;Building+products+people+love;Building Android Apps & Modern Web Experiences" alt="Dashboard Header"/>
 </div>
 
 ## ⌨️ About Me
@@ -19,28 +19,37 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://darkcreative.xyz)
 </p>
 
-## 🧑‍💻 About Me
+## 🏗️ Architecture Skills
 
-| | |
-|:--|:--|
-| 🔭 **Working on** | YOUR_PROJECT |
-| 🌱 **Learning** | YOUR_LEARNING |
-| 📍 **Location** | YOUR_CITY, YOUR_COUNTRY |
-| 💼 **Role** | Full Stack Developer |
-| 📫 **Email** | YOUR_EMAIL |
-| ⚡ **Fun fact** | YOUR_FUN_FACT |
+| Layer | Technologies |
+|-------|-------------|
+| 🖥️ Frontend | YOUR_TOPICS |
+| ⚙️ Backend & Tools | YOUR_TOOLS |
 
-## 🛠 Tech Stack
+## 📊 Activity Dashboard
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=8" />
-</p>
+<div align="center">
+  <img src="https://github-readmeapp.vercel.app/api?username=darkcreative1&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165"/>
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=darkcreative1&layout=compact&theme=github_dark&hide_border=true" height="165"/>
+</div>
 
 ## 💡 Top Languages
 
-<p align="center">
-  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=darkcreative1&layout=donut&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9"/>
-</p>
+<div align="center">
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=darkcreative1&layout=donut&theme=github_dark&hide_border=true"/>
+</div>
+
+## 🔥 Streak
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=darkcreative1&theme=dark&hide_border=true&background=0f172a&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="55%"/>
+</div>
+
+## 🏆 Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=darkcreative1&theme=darkhub&no-frame=true&row=2&column=4"/>
+</div>
 
 ## 📈 Activity Graph
 
@@ -50,17 +59,17 @@
   </a>
 </p>
 
-## 🚀 Featured Projects
-
-- **[darkcreative1](https://github.com/DarkCreative1/darkcreative1)** — YOUR_PROJECT_1_DESC
-- **[YOUR_PROJECT_2](YOUR_PROJECT_2_DEMO)** — YOUR_PROJECT_2_DESC
+## 🔗 Projects
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+  <a href="https://github.com/DarkCreative1/darkcreative1">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=darkcreative1&repo=darkcreative1&theme=github_dark&hide_border=true"/>
+  </a>
+  <a href="YOUR_PROJECT_2_DEMO">
+    <img src="https://github-readmeapp.vercel.app/api/pin/?username=darkcreative1&repo=YOUR_PROJECT_2&theme=github_dark&hide_border=true"/>
+  </a>
 </div>
 
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/darkcreative1/darkcreative1/output/github-contribution-grid-snake.svg" alt="github contribution grid snake animation">
-</p>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,20,14,5&height=100&section=footer" width="100%"/>
+</div>
