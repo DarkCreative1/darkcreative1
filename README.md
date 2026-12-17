@@ -1,48 +1,50 @@
-# Hi there, I'm Dark Creative 👋
 
-### Building Android Apps & Modern Web Experiences
+# Hi, I'm DarkCreative 👋
 
-## ⌨️ About Me
+**Open Source Developer & Maintainer**
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Full%20Stack%20Developer%3BBuilding%20Android%20Apps%20%26%20Modern%20Web%20Experiences" alt="Typing SVG" />
-  </a>
-</p>
+I build open-source developer tools, high-performance libraries, and modern cross-platform applications.
 
-## 🤝 Connect with me
+## 🚀 Featured Open Source Projects
 
-<p align="center">
-    
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/darkcreative1)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://darkcreative.xyz)
-</p>
+| Project | Description | Stack |
+|---|---|---|
+| [ytdlm-rust](https://github.com/DarkCreative1/ytdlm-rust) | Asynchronous media toolkit with native CLI, HTTP gateway and multi-language SDKs. | Rust |
+| [Wavebox](https://github.com/DarkCreative1/muzikdinlemev1) | Full-stack music discovery and playback platform. | React, Node.js, Rust |
+| [SpotifyWidget](https://github.com/DarkCreative1/SpotifyWidget) | Customizable desktop media overlay for Windows. | Electron, JavaScript |
+| [CodeShareClone](https://github.com/DarkCreative1/CodeShareClone) | Real-time collaborative code sharing application. | C#, ASP.NET Core |
 
-## 📊 GitHub Stats
+## 🛠️ Technical Skills
 
-<p align="center">
-  <img src="https://github-readmeapp.vercel.app/api?username=darkcreative1&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9&icon_color=58A6FF&border_radius=15&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-</p>
+**Languages**
 
-## 💡 Top Languages
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-<p align="center">
-  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=darkcreative1&layout=donut&theme=transparent&hide_border=true" alt="Top Languages" />
-</p>
+**Frameworks & Tools**
 
-## 📈 Activity Graph
+React · Node.js · Fastify · Electron · ASP.NET Core · Jetpack Compose · GitHub Actions
 
-<p align="center">
-  <a href="https://github.com/darkcreative1">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=darkcreative1&custom_title=Activity%20Graph&bg_color=0d1117&color=58A6FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph">
-  </a>
-</p>
+## 🌱 Open Source Focus
 
-## 🧪 Projects
+- Building reusable and efficient developer tools.
+- Improving cross-platform compatibility and reliability.
+- Maintaining clear documentation and reproducible benchmarks.
+- Encouraging community contributions and collaboration.
+- Developing sustainable open-source software.
 
-<p align="center"><img src="https://github-readmeapp.vercel.app/api/pin/?username=darkcreative1&repo=darkcreative1&theme=tokyonight&hide_border=true" aldarkcreative1t="" /></p>
-<p align="center"><img src="https://github-readmeapp.vercel.app/api/pin/?username=DarkCreative1&repo=SpotifyWidget&theme=tokyonight&hide_border=true" /></p>
-<p align="center"><img src="https://github-readmeapp.vercel.app/api/pin/?username=DarkCreative1&repo=CodeShareClone&theme=tokyonight&hide_border=true" /></p>
+## 🤝 Contributing
 
+Contributions, bug reports, feature requests, and technical feedback are welcome across my open-source projects.
 
-<p align="center">⭐ From <a href="https://github.com/darkcreative1">darkcreative1</a> with love</p>
+## 📊 GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DarkCreative1&show_icons=true&theme=github_dark&hide_border=true)
+
+## 🌐 Connect
+
+- Website: [darkcreative.xyz](https://darkcreative.xyz)
+- GitHub: [@DarkCreative1](https://github.com/DarkCreative1)
