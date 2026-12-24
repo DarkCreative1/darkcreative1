@@ -42,7 +42,7 @@ Contributions, bug reports, feature requests, and technical feedback are welcome
 
 ## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DarkCreative1&show_icons=true&theme=github_dark&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=DarkCreative&include_all_commits=true&theme=dark_github)
 
 ## 🌐 Connect
 
